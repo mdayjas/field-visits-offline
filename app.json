@@ -1,0 +1,43 @@
+{
+  "expo": {
+    "name": "Field Visits",
+    "slug": "field-visits-offline",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "scheme": "field-visits",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.mdayjas.fieldvisits"
+    },
+    "android": {
+      "package": "com.mdayjas.fieldvisits",
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Field Visits attaches a photo of the shop front to the visit.",
+          "cameraPermission": "Field Visits uses the camera to photograph the shop front.",
+          "microphonePermission": false
+        }
+      ],
+      "expo-status-bar"
+    ],
+    "experiments": {
+      "typedRoutes": false
+    }
+  }
+}
